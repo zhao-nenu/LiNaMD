@@ -1,0 +1,39 @@
+# Python & testing
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# MD runs, trajectories, checkpoints & scheduler outputs
+runs/
+run_disorder/
+models/
+outputs/
+reports/
+plots/
+work/
+*.xyz
+*.npz
+*.pt
+*.pt2
+*.cube
+*.parquet
+slurm-*.out
+timing_*.tsv
+nvdmon_*.log
+gpumd.log
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.tmp
